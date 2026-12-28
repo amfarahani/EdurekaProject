@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "edureka-ai-groq-clean"
+name = "edureka-ai"
 version = "1.0.0"
 description = "Groq-powered enterprise document knowledge system"
 requires-python = ">=3.11"
