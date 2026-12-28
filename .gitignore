@@ -12,3 +12,5 @@ data/uploads/*
 data/vector_store/*
 logs/
 *.log
+# Ignore temporary Microsoft Office files
+~$*
