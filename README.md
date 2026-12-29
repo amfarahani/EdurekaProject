@@ -49,6 +49,24 @@ Stop both processes with Ctrl+C.
 
 API documentation: http://127.0.0.1:8000/docs. Health: http://127.0.0.1:8000/health.
 
+## Sample Documents and Application Testing
+
+The `sampleExampleDocuments/` directory contains two sample enterprise
+documents provided for testing and demonstrating the application's
+capabilities:
+
+- `Northstar_Employee_Handbook.pdf`: A fictional employee handbook
+  containing company policies, employee benefits, purchasing
+  procedures, travel expenses, and information security guidelines.
+- `Northstar_Operations_Data.xlsx`: A fictional enterprise workbook
+  containing project management and IT support ticket data.
+
+Users can upload these documents through the application interface
+to demonstrate document ingestion, semantic search, Retrieval-Augmented
+Generation (RAG), agentic reasoning, conversational AI, and
+response validation. Both documents contain fictional data and
+are provided exclusively for testing and demonstration purposes.
+
 ## Architecture and workflow
 
 Streamlit UI → FastAPI → format-specific extraction → overlapping chunks →
@@ -71,7 +89,7 @@ The implementation covers project foundation, interaction, document ingestion,
 chunking, vector storage, retrieval, RAG, agent reasoning, reliability/safety and
 local deployment — the ten capstone tasks in one integrated application.
 
-![alt text](image-1.png)
+![Edureka AI System Architecture](Edureka_AI_System_Architecture.png)
 
 
 ## Limitations and deployment boundary
